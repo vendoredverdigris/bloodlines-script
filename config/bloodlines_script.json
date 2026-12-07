@@ -1,0 +1,7 @@
+{
+  "package": "bloodlines-script",
+  "target": "Bloodlines",
+  "version": "v1.8.3",
+  "arch": "x86_64",
+  "salt": "acbfbb"
+}
